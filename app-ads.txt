@@ -1,6 +1,1 @@
-# Retro Factory — `app-ads.txt` 템플릿
-# 1. Google AdMob > 앱 > 모든 앱 보기 > app-ads.txt 탭에서 내 게시자 ID 스니펫을 복사하세요.
-# 2. 아래 예시 줄의 '#'을 제거하고 실제 발급받은 줄로 교체한 뒤 배포하세요.
-#
-# 예시:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-3361011920912329, DIRECT, f08c47fec0942fa0

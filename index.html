@@ -4,22 +4,28 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Retro Factory | 레트로 팩토리</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <meta property="og:title" content="Retro Factory | 레트로 팩토리" />
+  <meta property="og:description" content="Mobile &amp; PC Indie Game Studio" />
+  <meta property="og:image" content="https://retrofactorygames.github.io/apple-touch-icon.png" />
   <style>
     :root {
-      --bg: #0f1117;
-      --card: #181c26;
-      --border: #2a3040;
-      --text: #eef1f7;
-      --muted: #9aa4b8;
-      --accent: #5eead4;
+      --bg: #000000;
+      --card: #0d0d0d;
+      --border: #2c2923;
+      --cream: #FFF4D8;
+      --muted: #d4c8ad;
+      --yellow: #FFD600;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
       background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      padding: 40px 20px;
+      color: var(--cream);
+      line-height: 1.7;
+      font-size: 16px;
+      padding: 48px 20px 64px;
     }
     .container {
       max-width: 720px;
@@ -27,62 +33,88 @@
     }
     header {
       border-bottom: 1px solid var(--border);
-      padding-bottom: 24px;
+      padding-bottom: 28px;
       margin-bottom: 32px;
     }
-    .badge {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--accent);
-      border: 1px solid rgba(94, 234, 212, 0.35);
-      padding: 2px 10px;
-      border-radius: 999px;
-      margin-bottom: 12px;
+    .brand-logo {
+      display: block;
+      width: 280px;
+      max-width: 78%;
+      height: auto;
+      margin-bottom: 14px;
     }
-    h1 { font-size: 2rem; letter-spacing: -0.02em; }
-    .subtitle { color: var(--muted); margin-top: 6px; }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1rem;
+      font-weight: 500;
+    }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 24px;
+      padding: 24px 26px;
       margin-bottom: 20px;
     }
-    h2 { font-size: 1.1rem; margin-bottom: 10px; color: var(--accent); }
-    p, li { color: var(--muted); font-size: 0.95rem; }
-    ul { padding-left: 18px; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .links { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 8px; }
-    footer {
-      margin-top: 40px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      font-size: 0.85rem;
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--yellow);
+    }
+    p, li {
+      color: var(--cream);
+      font-size: 1rem;
+    }
+    .sub-note {
       color: var(--muted);
+    }
+    a {
+      color: var(--yellow);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover { text-decoration: underline; }
+    .links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    footer {
+      margin-top: 44px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    footer p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 4px;
+    }
+    footer strong {
+      color: var(--cream);
     }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <span class="badge">INDIE GAME STUDIO</span>
-      <h1>Retro Factory (레트로 팩토리)</h1>
-      <p class="subtitle">Mobile Game Development &amp; Publishing</p>
+      <img class="brand-logo" src="./logo_dark.png" alt="RETRO FACTORY" width="1496" height="520" />
+      <p class="subtitle">레트로 팩토리 · Mobile &amp; PC Indie Game Studio</p>
     </header>
 
     <section class="card">
       <h2>About</h2>
       <p>
-        Retro Factory(레트로 팩토리)는 모바일 게임을 기획, 개발 및 서비스하는 인디 게임 스튜디오입니다.
+        Retro Factory(레트로 팩토리)는 모바일 및 PC 게임을 기획, 개발, 서비스하는 인디 게임 스튜디오입니다.
       </p>
     </section>
 
     <section class="card">
       <h2>Support &amp; Contact</h2>
-      <p>게임 이용 문의, 버그 제보 및 개인정보 관련 문의는 아래 이메일로 연락해 주세요.</p>
-      <p style="margin-top: 8px;">
+      <p class="sub-note">게임 이용 문의, 버그 제보 및 개인정보 관련 문의는 아래 이메일로 연락해 주세요.</p>
+      <p style="margin-top: 10px;">
         Email: <a href="mailto:retrofactoryadmin@gmail.com">retrofactoryadmin@gmail.com</a>
       </p>
     </section>
@@ -99,8 +131,8 @@
     <footer>
       <p><strong>상호명:</strong> 레트로 팩토리 (Retro Factory)</p>
       <p><strong>사업자등록번호:</strong> [추후 입력] | <strong>통신판매업 신고번호:</strong> [추후 입력]</p>
-      <p><strong>사업장 소재지:</strong> [추후 입력]</p>
-      <p style="margin-top: 8px;">&copy; 2026 Retro Factory. All rights reserved.</p>
+      <p><strong>사업장 소재지:</strong> 경기도 성남시 분당구 판교로711번길 10, 402-가26호</p>
+      <p style="margin-top: 10px;">&copy; 2026 Retro Factory. All rights reserved.</p>
     </footer>
   </div>
 </body>
